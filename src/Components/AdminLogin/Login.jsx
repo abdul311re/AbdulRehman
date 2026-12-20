@@ -61,10 +61,10 @@ function Login() {
     <div>
       <div>
     <button
-            className="flex items-center gap-2 rounded-md py-1.5 px-3 text-sm/6  text-white font-semibold bg-purple"
+            className="flex items-center gap-2 rounded-md py-1.5 px-3 text-sm/6  text-white font-semibold bg-ar-aubergine"
             onClick={handleClick(0)} 
           >
-            Log in <span aria-hidden="true">&rarr;</span>
+            Get a quote <span aria-hidden="true">&rarr;</span>
     </button>
     </div>
         <Popover

@@ -71,22 +71,22 @@ const Services = [
        { name: 'Speech Recognition', Route: '/Website' },
      ],
      },
-     { name: 'Cloud Services' , 
-      Route:'/Website',
-      subServices: [
-       { name: 'Cloud Application Development', Route: '/Website' },
-       { name: 'Cloud Migration', Route: '/Website' },
-       { name: 'CLoud Sport & Maintanence', Route: '/Website' },
-     ],
-     },
-     { name: 'Staff Augmentation' , 
-      Route:'/Website',
-      subServices: [
-       { name: 'Hire Andriod App Developer', Route: '/Mobile' },
-       { name: 'Hire IOS App Developer', Route: '/Mobile' },
-       { name: 'Hire Nodejs Developer', Route: '/Website' },
-     ],
-     },
+    //  { name: 'Cloud Services' , 
+    //   Route:'/Website',
+    //   subServices: [
+    //    { name: 'Cloud Application Development', Route: '/Website' },
+    //    { name: 'Cloud Migration', Route: '/Website' },
+    //    { name: 'CLoud Sport & Maintanence', Route: '/Website' },
+    //  ],
+    //  },
+    //  { name: 'Staff Augmentation' , 
+    //   Route:'/Website',
+    //   subServices: [
+    //    { name: 'Hire Andriod App Developer', Route: '/Mobile' },
+    //    { name: 'Hire IOS App Developer', Route: '/Mobile' },
+    //    { name: 'Hire Nodejs Developer', Route: '/Website' },
+    //  ],
+    //  },
      { name: 'Digital Marketing Services' , 
       Route:'/Website',
       subServices: [
@@ -95,13 +95,13 @@ const Services = [
        { name: 'Search Engine Optimization', Route: '/Website' },
      ],
      },
-     { name: 'Blockchain Development' , 
-      Route:'/Website',
-      subServices: [
-       { name: 'Metaverse Development', Route: '/Mobile' },
-       { name: 'Nft Development', Route: '/Mobile' },
-     ],
-     },
+    //  { name: 'Blockchain Development' , 
+    //   Route:'/Website',
+    //   subServices: [
+    //    { name: 'Metaverse Development', Route: '/Mobile' },
+    //    { name: 'Nft Development', Route: '/Mobile' },
+    //  ],
+    //  },
     ]
 const callsToAction = [
   { name: 'Watch demo', href: '#', icon: PlayCircleIcon },
@@ -131,15 +131,15 @@ export default function Header() {
   };
 
   return (
-    <header className="bg-white sticky top-0 z-50">
-      <nav aria-label="Global" className=" flex  items-center justify-between p-5 lg:px-20 md:px-10 ">
-        <div className="flex lg:flex-1">
+    <header className="bg-ar-background sticky top-0 z-50">
+      <nav aria-label="Global" className=" flex  items-center justify-between p-5 lg:px-0 md:mx-16 mx-0 md:px-10 border-b border-ar-border">
+        <div className="flex lg:flex-1 ">
           <Link to="/" className="-m-1.5 p-1.5">
             <span className="sr-only">Your Company</span>
             <img
               alt=""
               src={Arlogo}
-              className=" h-16 sm:h-16 lg:h-20 w-auto absolute top-0  "
+              className=" h-16 sm:h-16 lg:h-18 w-auto absolute top-1  "
             />
           </Link>
         </div>
@@ -320,7 +320,7 @@ export default function Header() {
       </nav>
       <Dialog open={mobileMenuOpen} onClose={setMobileMenuOpen}  className="lg:hidden">
         <div className="fixed inset-0 z-10 " />
-        <DialogPanel className="fixed inset-y-0 right-0 z-10 w-4/5 h-auto mt-2 overflow-y-auto bg-white px-3 py-0 top-14 sm:max-w-sm sm:ring-1 sm:ring-gray-900/10 border-t  border-l ">
+        <DialogPanel className="fixed inset-y-0 right-0 z-10 w-4/5 h-auto mt-2  overflow-y-auto bg-white px-3 py-0 top-14 sm:max-w-sm sm:ring-1 sm:ring-gray-900/10 border-t  border-l ">
           <div className="mt-6 flow-root">
             <div className="-my-6 divide-y divide-gray-500/10">
               <div className="space-y-2 py-6">

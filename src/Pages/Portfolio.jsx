@@ -14,11 +14,11 @@ import close from "../Assets/Close.svg";
 const Portfolio = () =>{
   const [isClose, setIsClose] = useState(false);
 return(<>
- <div className="h-full bg-black flex items-center justify-center lg:p-16  p-4">
+ <div className="h-full bg-black flex items-center justify-center lg:p-16  p-4 ">
  <div className="container  w-7xl">
           <div className="lg:flex  gap-5">
           <div className="lg:w-1/5 sm:w-full flex-auto  ">
-  <div className="sticky top-[50px] bg-bgport lg:rounded-2xl rounded-t-2xl text-white lg:flex lg:flex-col items-center justify-center lg:py-12 py-8">
+  <div className="fixed bg-bgport lg:rounded-2xl rounded-t-2xl text-white lg:flex lg:flex-col items-center justify-center lg:py-8 py-8 px-8">
     <div className="flex lg:block">
     <div className="lg:w-40 w-20 lg:h-32 h-20 ml-2 lg:ml-0 rounded-xl bg-[#2e2929] flex items-center justify-center">
       <img className="w-2/4" src={Avatar} alt="Profile Avatar" />

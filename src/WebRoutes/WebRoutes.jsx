@@ -1,5 +1,6 @@
 // src/Routes/Webroute.jsx
 import  { Suspense, lazy } from 'react';
+import Loader from '../Components/loading.jsx';
 import { Routes, Route , Navigate  } from 'react-router-dom';
 const Firstpage = lazy(() => import('../Pages/Career/Firstpage.jsx'));
 const Secondpage = lazy(() => import('../Pages/Career/Secondpage.jsx'));
@@ -15,18 +16,7 @@ const Quotation = lazy(() => import('../Pages/Website/Quotation.jsx'));
 const WebRoutes = () => {
 
   return (
-    <Suspense
-      fallback={
-        <div className="d-flex justify-content-center">
-          <div className="loadingio-spinner-ripple-9yaj8a57f0u">
-            <div className="ldio-24eutxqm1o1">
-              <div></div>
-              <div></div>
-            </div>
-          </div>
-        </div>
-      }
-    >
+    <Suspense fallback={<Loader />}>
       <Routes>
       <Route exact path="/" element={<Home />} />
         <Route path="/first" element={<Firstpage />} />
