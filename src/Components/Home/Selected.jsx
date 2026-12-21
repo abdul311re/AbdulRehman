@@ -17,7 +17,7 @@ const focusRing =
 const scrollbar = "dir-scroll";
 
 const SCROLLBAR_CSS = `
-.dir-scroll::-webkit-scrollbar { width: 6px; height: 6px; }
+.dir-scroll::-webkit-scrollbar { width: 4px; height: 4px; }
 .dir-scroll::-webkit-scrollbar-button { display: none; width: 0; height: 0; }
 .dir-scroll::-webkit-scrollbar-track { background: transparent; }
 .dir-scroll::-webkit-scrollbar-thumb { background: #673753; border-radius: 9999px; }
@@ -503,7 +503,7 @@ const PeopleView = ({ showEmail }) => {
         ))}
       </div>
 
-      <ul className={`mt-2 min-h-0 flex-1 overflow-y-auto pb-2 ${scrollbar}`}>
+      <ul className={`mt-2 min-h-0 flex-1 overflow-y-auto pb-2  pr-4 ${scrollbar}`}>
         {list.map((p) => (
           <li
             key={p.name}

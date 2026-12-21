@@ -1,4 +1,6 @@
+
 import "../../App.css";
+
 import F1830 from "../../Assets/PropasalSvg/Frame-1830.svg";
 import F1831 from "../../Assets/PropasalSvg/Frame-1831.svg";
 import Sitemap from "../../Assets/PropasalSvg/Sitemap-1.svg";
@@ -12,118 +14,240 @@ import Content from "../../Assets/PropasalSvg/Content.svg";
 import Descrip from "../../Assets/PropasalSvg/Description.svg";
 import User from "../../Assets/PropasalSvg/UserFlow.svg";
 import Wire1 from "../../Assets/PropasalSvg/Wireframes-1.svg";
- function Proposal(){
-   return(<>
- <h2 className="text-center text-2xl lg:text-2.5xl font-bold edu-au-vic-wa-nt-pre-uniquifier text-charcoal  lg:pt-4 lg:pb-6 pb-0">Craft compelling and results-driven proposals</h2>
- <div className="flex flex-col items-center justify-center">
- <section className="bg-white lg:mx-20 mx-0 prop-width w-20rem md:w-50rem lg:w-74rem mt-10 lg:rounded-2.3xl rounded-3xl shadow-lg">
-   <div className="lg:flex lg:px-12 px-6 py-10">
-    <div className="basis-1/2 ">
-        <div className="flex gap-2">
-            <div><button className="bg-charcoal rounded-md border-charcoal border px-2 py-1"><p className="text-white text-xs">Phase 1</p></button></div>
-            <div><button className="bg-white rounded-md border-charcoal border px-2 py-1"><p className="text-xs">25% in sales</p></button></div>
-        </div>
-        <div className="py-4">
-            <h3 className=" prop-h3 lg:text-2.1rem leading-extra-loose propos-h3 text-2xl text-black poppins-bold-italic  lg:w-4/5 ">Design a comprehensive collection of visuals for a website proposal pitch.</h3>            
-        </div>
-        <div className="prop-pt flex lg:pt-24 pt-10 propos-div">
-            <div className="basis-1/2">
-            <div>
-                <img src={Page} width={"20px"} alt="" />
-                <h4 className="font-semibold pt-1 pb-2">Brief</h4>
-                <p className="text-xs propose-p text-charcoal font-semibold lg:w-4/5  w-11/12 opacity-50">Develop a project outline in Artistic Rule for crafting a comprehensive sales proposal for a Web.</p>
-            </div>
-            <div className="pt-6 lg:pt-8 pb-6">
-                <img src={F1831} width={"20px"} alt="" />
-                <h4 className="font-semibold lg:pt-0 md:pt-0 pt-1 pb-2 leading-3 lg:leading-tight md:leading-tight">AI-Powered generator</h4>
-                <p className="text-xs propose-p text-charcoal font-semibold lg:w-4/5 w-11/12 opacity-50">We offer tools for crafting sitemaps and wireframes, enabling rapid project setup and streamlined planning with the support of AI.</p>
-            </div>
-            </div>
-            <div className="basis-1/2">
-            <div>
-                <img src={Sitemap} width={"20px"} alt="" />
-                <h4 className="font-semibold pt-1 pb-2">Sitemap creation</h4>
-                <p className="text-xs propose-p text-charcoal font-semibold lg:w-4/5 w-11/12 opacity-50">An engaging visual sitemap with integrated page editing, AI-powered content generation.</p>
-            </div>
-            <div className=" pt-6 pb-6">
-                <img src={F1830} width={"20px"} alt="" />
-                <h4 className="font-semibold pt-1 pb-2">Website structure</h4>
-                <p className="text-xs propose-p text-charcoal font-semibold lg:w-4/5 w-11/12 opacity-50">Quickly create a high-level overview of your project using the visual Information Architecture tool in just minutes.</p>
-            </div>
-            </div>
-        </div>
-    </div>
-    <div className="basis-1/2 ">
-    <div className="flex gap-4">
-        <div className="basis-1/2">
-        <img src={Map} alt="" /></div>
-        <div className="basis-1/2">
-        <img src={Ai} alt="" /></div>
-    </div>
-    <div className="pt-5">
-        <img src={F1823} alt="" />
-    </div>
-    </div>
-   </div>
-  </section>
 
-  {/* Second portion */}
-  <section className="bg-white lg:mx-20 mx-4 prop-width w-20rem md:w-50rem lg:w-74rem mt-10 lg:rounded-2.3xl rounded-3xl shadow-lg">
-   <div className="lg:flex lg:px-12 px-6 py-10 gap-6">
-   <div className="basis-1/2 ">
-    <div className="flex gap-4">
-        <div className="basis-1/2 ">
-        <img src={Wire} alt="" /></div>
-        <div className="basis-1/2  md:flex md:justify-center md:items-center flex-col">
-        <img src={Flow} alt="" />
-        <div className="lg:pt-5 md:pt-8 pt-2">
-        <img src={Content} alt="" />
+const featuresOne = [
+  {
+    icon: Page,
+    title: "Brief",
+    description:
+      "Develop a project outline in Artistic Rule for crafting a comprehensive sales proposal for a web project.",
+  },
+  {
+    icon: Sitemap,
+    title: "Sitemap creation",
+    description:
+      "An engaging visual sitemap with integrated page editing and AI-powered content generation.",
+  },
+  {
+    icon: F1831,
+    title: "AI-Powered generator",
+    description:
+      "We offer tools for crafting sitemaps and wireframes, enabling rapid project setup and streamlined planning with AI.",
+  },
+  {
+    icon: F1830,
+    title: "Website structure",
+    description:
+      "Quickly create a high-level overview of your project using the visual Information Architecture tool.",
+  },
+];
+
+const featuresTwo = [
+  {
+    icon: Wire1,
+    title: "Pre-made templates",
+    description:
+      "A visual resource library that enhances proposal creation efficiency, enabling clients to complete the process faster.",
+  },
+  {
+    icon: Descrip,
+    title: "Content",
+    description:
+      "Gather text and visual content for each webpage using an editor similar to Notion, and create compelling writing.",
+  },
+  {
+    icon: Wire1,
+    title: "Wireframes",
+    description:
+      "Design high-fidelity prototypes using a comprehensive template library and showcase them to clients.",
+  },
+  {
+    icon: User,
+    title: "User flows",
+    description:
+      "A straightforward approach to designing outstanding user experiences and validating proposed solutions.",
+  },
+];
+
+function Feature({ icon, title, description }) {
+  return (
+    <div className="flex flex-col items-start">
+      <img
+        src={icon}
+        alt=""
+        className="w-6 h-6 object-contain mb-3"
+      />
+
+      <h4 className="text-sm md:text-base font-semibold text-[#000000] mb-2">
+        {title}
+      </h4>
+
+      <p className="text-xs md:text-sm leading-relaxed text-[#424040] opacity-80 max-w-xs">
+        {description}
+      </p>
     </div>
-        </div>
-    </div>
-    </div>
-    <div className="basis-1/2 lg:px-6 px-2 lg:pt-2 pt-10">
-        <div className="flex gap-2">
-            <div><button className="bg-charcoal rounded-md border-charcoal border px-2 py-1"><p className="text-white text-xs">Phase 1</p></button></div>
-            <div><button className="bg-white rounded-md border-charcoal border px-2 py-1"><p className="text-xs">25% in sales</p></button></div>
-        </div>
-        <div className="py-4">
-            <h3 className="prop-h3 lg:text-3xl propos-h31 text-2xl text-black poppins-bold-italic !leading-extra-loose  ">Enhance your proposal with added value: UX design, wireframes, content strategy, and user flow mapping.</h3>            
-        </div>
-        <div className="prop-pt flex lg:pt-12 pt-10">
-            <div className="basis-1/2">
-            <div>
-                <img src={Wire1} width={"20px"} alt="" />
-                <h4 className="font-semibold pt-1 pb-2">Pre-made templates
-                </h4>
-                <p className="text-xs propose-p text-charcoal font-semibold  w-11/12 opacity-50">A visual resource library that enhances proposal creation efficiency, enabling clients to complete the process up to five times faster.</p>
-            </div>
-            <div className="pt-6 pb-6">
-                <img src={Wire1} width={"20px"} alt="" />
-                <h4 className="font-semibold lg:pt-0 md:pt-0 pt-1 pb-2 leading-3 lg:leading-tight md:leading-tight">Wireframes
-                </h4>
-                <p className="text-xs propose-p  text-charcoal font-semibold w-11/12 opacity-50">Design high-fidelity prototypes using a comprehensive template library and showcase them to clients as a vision of their future website.</p>
-            </div>
-            </div>
-            <div className="basis-1/2">
-            <div>
-                <img src={Descrip} width={"20px"} alt="" />
-                <h4 className="font-semibold pt-1 pb-2">Content
-                </h4>
-                <p className="text-xs propose-p text-charcoal font-semibold w-11/12 opacity-50">Gather text and visual content for each webpage using an editor similar to Notion, and captivate audiences with compelling, high-quality writing.</p>
-            </div>
-            <div className=" pt-6 pb-6">
-                <img src={User} width={"20px"} alt="" />
-                <h4 className="font-semibold pt-1 ">User flows
-                </h4>
-                <p className="text-xs text-charcoal propose-p font-semibold w-11/12 opacity-50">A straightforward and minimalist approach to designing outstanding user experiences in just minutes, enabling you to validate proposed solutions efficiently.</p>
-            </div>
-            </div>
-        </div>
-    </div>
-   </div>
-  </section>
-  </div>
- </>)
+  );
 }
-export  default Proposal;
+
+function PhaseLabel() {
+  return (
+    <div className="flex flex-wrap items-center gap-2">
+      <span className="bg-[#62324D] text-white text-xs font-medium px-3 py-1.5 rounded-md">
+        Phase 1
+      </span>
+
+      <span className="bg-white text-[#424040] border border-[#E2E2E3] text-xs font-medium px-3 py-1.5 rounded-md">
+        25% in sales
+      </span>
+    </div>
+  );
+}
+
+function Proposal() {
+  return (
+    <section className="bg-[#FEFDFD] py-14 md:py-20 px-5 md:px-8 lg:px-16 font-sans">
+
+      {/* Section Heading */}
+      <div className="max-w-6xl mx-auto mb-10 md:mb-14">
+        <p className="text-xs uppercase tracking-[0.18em] text-[#5F2648] font-semibold mb-3 text-center">
+          Our process
+        </p>
+
+        <h2 className="text-center text-2xl md:text-3xl lg:text-4xl font-semibold tracking-tight text-[#000000]">
+          Craft compelling and results-driven proposals
+        </h2>
+
+        <p className="text-center text-sm md:text-base text-[#424040] mt-3">
+          Everything you need to plan, structure and present your ideas.
+        </p>
+      </div>
+
+      <div className="max-w-full mx-auto flex flex-col gap-8">
+
+        {/* First Section */}
+        <section className="bg-white border-t border-[#E2E2E3]  overflow-hidden">
+
+          <div className="grid grid-cols-1 lg:grid-cols-2 gap-10 lg:gap-12 py-10 px-2 md:p-10 lg:p-12">
+
+            {/* Left Content */}
+            <div className="flex flex-col">
+
+              <PhaseLabel />
+
+              <h3 className="text-2xl md:text-3xl lg:text-4xl font-semibold leading-tight tracking-tight text-[#000000] mt-6 max-w-xl">
+                Design a comprehensive collection of visuals for a website proposal pitch.
+              </h3>
+
+              {/* Features */}
+              <div className="grid grid-cols-2 gap-x-6 gap-y-8 mt-10 lg:mt-auto lg:pt-16">
+
+                {featuresOne.map((feature, index) => (
+                  <Feature key={index} {...feature} />
+                ))}
+
+              </div>
+            </div>
+
+            {/* Right Visuals */}
+            <div className="flex flex-col gap-5">
+
+              <div className="grid grid-cols-2 gap-4">
+
+                <div className="bg-[#F1E7E0] rounded-xl p-3 flex items-center justify-center">
+                  <img
+                    src={Map}
+                    alt="Visual mapping"
+                    className="w-full h-auto object-contain"
+                  />
+                </div>
+
+                <div className="bg-[#F1E7E0] rounded-xl p-3 flex items-center justify-center">
+                  <img
+                    src={Ai}
+                    alt="AI generator"
+                    className="w-full h-auto object-contain"
+                  />
+                </div>
+
+              </div>
+
+              <div className="bg-[#F1E7E0] rounded-xl p-3">
+                <img
+                  src={F1823}
+                  alt="Website proposal preview"
+                  className="w-full h-auto object-contain rounded-lg"
+                />
+              </div>
+
+            </div>
+          </div>
+        </section>
+
+        {/* Second Section */}
+        <section className="bg-white border-t  border-[#E2E2E3]  overflow-hidden">
+
+          <div className="grid grid-cols-1 lg:grid-cols-2 gap-10 lg:gap-12 py-10 px-2 md:p-10 lg:p-12">
+
+            {/* Left Visuals */}
+            <div className="flex items-center">
+
+              <div className="grid grid-cols-2 gap-4 w-full">
+
+                <div className="bg-[#F1E7E0] rounded-xl p-3 flex items-center">
+                  <img
+                    src={Wire}
+                    alt="Website wireframes"
+                    className="w-full h-auto object-contain"
+                  />
+                </div>
+
+                <div className="flex flex-col gap-4">
+
+                  <div className="bg-[#F1E7E0] rounded-xl p-3 flex items-center justify-center">
+                    <img
+                      src={Flow}
+                      alt="User flows"
+                      className="w-full h-auto object-contain"
+                    />
+                  </div>
+
+                  <div className="bg-[#F1E7E0] rounded-xl p-3 flex items-center justify-center">
+                    <img
+                      src={Content}
+                      alt="Content strategy"
+                      className="w-full h-auto object-contain"
+                    />
+                  </div>
+
+                </div>
+              </div>
+            </div>
+
+            {/* Right Content */}
+            <div className="flex flex-col">
+
+              <PhaseLabel />
+
+              <h3 className="text-2xl md:text-3xl lg:text-4xl font-semibold leading-tight tracking-tight text-[#000000] mt-6">
+                Enhance your proposal with added value: UX design, wireframes, content strategy, and user flow mapping.
+              </h3>
+
+              {/* Features */}
+              <div className="grid grid-cols-2 gap-x-6 gap-y-8 mt-10 lg:mt-12">
+
+                {featuresTwo.map((feature, index) => (
+                  <Feature key={index} {...feature} />
+                ))}
+
+              </div>
+
+            </div>
+          </div>
+        </section>
+
+      </div>
+    </section>
+  );
+}
+
+export default Proposal;

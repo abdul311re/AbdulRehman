@@ -5,6 +5,7 @@ import Proposal from "../../Components/Home/Proposal";
 import About from "../../Components/Home/Homeabout";
 import Curve from "../../Assets/Curve-white.svg";
 import SelectedWork from "../../Components/Home/Selected";
+import Blog from "../../Components/Home/Blogsection"
 // import Tick from "../../Assets/Tick/Tick.png";
 import Pk from "../../Assets/pk.png";
 // import Login from "../../Components/AdminLogin/Login";
@@ -30,12 +31,13 @@ const Home = () => {
     <Services/>
     </section>
     <SelectedWork/>
+    <Blog/>
     {/* ////////////////////////////////Proposal Component////////////////////////////////// */}
-     <section className="bg-Hex element py-10 w-full ">
+     <section >
       <Proposal />
      </section>
      {/* ////////////////////////////////HomeAbout Component////////////////////////////////// */}
-     <section className="bg-Hex element py-10 w-full">
+     <section >
      <About/>
      </section>
     </>)
